@@ -1,12 +1,15 @@
-# unit3-repo
-learning
+# calculator (python)
+It is a simple menu driven calculator code of python to perform basic operations like addition, substraction, multiplication, division.
+Written using user defined function
 
-This is secong line added
+## Installation
 
-##Installation
-
-1. Step 1
-2. Step 2
+Step 1: Clone the repository
+  ```bash
+git clone https://github.com/shikha43/unit3-repo.git
+cd unit3-repo.git
+  ```
+Step 2
 3. Step 3
 
    ***Use***: `pip install numpy` to install numpy
